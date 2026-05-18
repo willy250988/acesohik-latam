@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Errores comunes en Hikvision y cómo solucionarlos | AccesoHik LATAM
+    </title>
+
+    <meta
+        name="description"
+        content="Aprende qué significan los errores más comunes en equipos Hikvision como Device is inactive, cuenta vinculada o password incorrect y cómo solucionarlos."
+    >
+
+    <meta
+        name="keywords"
+        content="errores hikvision, device is inactive, cuenta vinculada hikvision, password incorrect hikvision, problemas hik-connect"
+    >
+
+    <link rel="stylesheet" href="../../style.css">
+
+    <link
+        rel="canonical"
+        href="https://hikunlock.lat/blog/codigo-error-hikvision/"
+    >
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-container">
+
+            <a href="/" class="logo">
+
+                <img 
+                    src="../../img/logo.png" 
+                    alt="AccesoHik LATAM"
+                    class="logo-img"
+                >
+
+                AccesoHik <span>LATAM</span>
+
+            </a>
+
+            <button class="nav-toggle" aria-label="Menú">☰</button>
+
+            <ul class="nav-menu">
+                <li><a href="../../index.html">Inicio</a></li>
+                <li><a href="../../faq.html">Preguntas Frecuentes</a></li>
+                <li><a href="../">Blog</a></li>
+                <li><a href="../../legal.html">Legal</a></li>
+                <li>
+                    <a href="../../index.html#contacto" class="nav-cta">
+                        Contactar
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="page-header">
+        <div class="container">
+
+            <h1>
+                ⚠️ Errores comunes en Hikvision y cómo solucionarlos
+            </h1>
+
+            <p>
+                Qué significan los mensajes más frecuentes en DVR/NVR Hikvision y qué hacer realmente para resolverlos.
+            </p>
+
+        </div>
+    </header>
+
+    <!-- CONTENIDO -->
+    <section class="legal-content">
+        <div class="container">
+
+            <!-- INTRO -->
+            <div class="legal-section">
+
+                <p>
+                    Los equipos Hikvision suelen mostrar mensajes de error cuando existe un problema de acceso, vinculación, red o configuración.
+                </p>
+
+                <p>
+                    Algunos errores son simples de resolver, mientras que otros requieren procedimientos técnicos específicos dependiendo del modelo y firmware.
+                </p>
+
+                <p>
+                    En esta guía te explicamos los mensajes más comunes y qué significa cada uno.
+                </p>
+
+            </div>
+
+            <!-- ERROR 1 -->
+            <div class="legal-section">
+
+                <h2>1. “Device is inactive”</h2>
+
+                <p>
+                    Este mensaje normalmente aparece en equipos nuevos o restaurados de fábrica.
+                </p>
+
+                <p>
+                    Significa que el DVR/NVR todavía no ha sido activado.
+                </p>
+
+                <h3 style="margin-bottom: 12px;">
+                    ✅ Cómo solucionarlo
+                </h3>
+
+                <ul>
+                    <li>Ingresar desde SADP Tool</li>
+                    <li>Crear una nueva contraseña</li>
+                    <li>Configurar preguntas o correo de recuperación</li>
+                    <li>Activar correctamente el dispositivo</li>
+                </ul>
+
+                <p>
+                    Una vez activado, el mensaje desaparecerá.
+                </p>
+
+            </div>
+
+            <!-- ERROR 2 -->
+            <div class="legal-section">
+
+                <h2>2. “Password incorrect”</h2>
+
+                <p>
+                    Es uno de los errores más comunes.
+                </p>
+
+                <p>
+                    Significa que la contraseña ingresada no coincide con la registrada en el equipo.
+                </p>
+
+                <h3 style="margin-bottom: 12px;">
+                    ⚠️ Causas frecuentes
+                </h3>
+
+                <ul>
+                    <li>Contraseña olvidada</li>
+                    <li>Bloq Mayús activado</li>
+                    <li>Teclado configurado incorrectamente</li>
+                    <li>Cambio previo realizado por otro técnico</li>
+                    <li>Equipo heredado o comprado usado</li>
+                </ul>
+
+                <h3 style="margin-bottom: 12px;">
+                    ✅ Solución recomendada
+                </h3>
+
+                <p>
+                    Intentar recuperación mediante:
+                </p>
+
+                <ul>
+                    <li>Correo configurado</li>
+                    <li>Preguntas de seguridad</li>
+                    <li>Archivo GUID</li>
+                </ul>
+
+                <p>
+                    Si no existen esos métodos, puede requerirse asistencia técnica especializada.
+                </p>
+
+            </div>
+
+            <!-- ERROR 3 -->
+            <div class="legal-section">
+
+                <h2>3. “The device is already added to another account”</h2>
+
+                <p>
+                    Este mensaje indica que el DVR/NVR ya está vinculado a otra cuenta Hik-Connect.
+                </p>
+
+                <p>
+                    Es extremadamente común en:
+                </p>
+
+                <ul>
+                    <li>Equipos de segunda mano</li>
+                    <li>Sistemas heredados</li>
+                    <li>Instalaciones antiguas</li>
+                    <li>Negocios cerrados</li>
+                </ul>
+
+                <h3 style="margin-bottom: 12px;">
+                    ⚠️ Importante
+                </h3>
+
+                <div class="legal-notice-box">
+
+                    <p>
+                        <strong>
+                            Resetear la contraseña NO elimina la vinculación Hik-Connect.
+                        </strong>
+                    </p>
+
+                </div>
+
+                <p>
+                    La cuenta vinculada debe eliminarse o realizar un procedimiento compatible con el modelo.
+                </p>
+
+            </div>
+
+            <!-- ERROR 4 -->
+            <div class="legal-section">
+
+                <h2>4. “Network unreachable”</h2>
+
+                <p>
+                    Este error significa que el equipo no tiene acceso correcto a internet o red local.
+                </p>
+
+                <h3 style="margin-bottom: 12px;">
+                    ✅ Posibles soluciones
+                </h3>
+
+                <ul>
+                    <li>Verificar cable de red</li>
+                    <li>Revisar configuración IP</li>
+                    <li>Confirmar acceso a internet</li>
+                    <li>Reiniciar router y DVR</li>
+                    <li>Configurar DNS correctamente</li>
+                </ul>
+
+            </div>
+
+            <!-- ERROR 5 -->
+            <div class="legal-section">
+
+                <h2>5. “Verification failed”</h2>
+
+                <p>
+                    Este mensaje aparece cuando el sistema detecta datos inválidos durante procesos de recuperación o vinculación.
+                </p>
+
+                <p>
+                    Puede deberse a:
+                </p>
+
+                <ul>
+                    <li>Firmware incompatible</li>
+                    <li>Datos incorrectos</li>
+                    <li>Archivos inválidos</li>
+                    <li>Versiones antiguas de software</li>
+                </ul>
+
+            </div>
+
+            <!-- QUE NO HACER -->
+            <div class="legal-section">
+
+                <h2>6. Qué NO hacer</h2>
+
+                <ul>
+                    <li>Instalar firmware aleatorio</li>
+                    <li>Usar herramientas no oficiales</li>
+                    <li>Forzar resets desconocidos</li>
+                    <li>Descargar “cracks” de internet</li>
+                    <li>Modificar configuraciones avanzadas sin respaldo</li>
+                </ul>
+
+                <div class="legal-notice-box">
+
+                    <p>
+                        <strong>
+                            Algunos errores pueden empeorar si se realizan procedimientos incompatibles con el firmware.
+                        </strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- SOPORTE -->
+            <div class="legal-section">
+
+                <h2>7. Cuándo necesitas soporte técnico</h2>
+
+                <p>
+                    Generalmente se requiere ayuda especializada cuando:
+                </p>
+
+                <ul>
+                    <li>El equipo está vinculado a otra cuenta</li>
+                    <li>No existe método de recuperación</li>
+                    <li>El firmware es reciente</li>
+                    <li>El sistema quedó bloqueado</li>
+                    <li>Existen errores persistentes de acceso</li>
+                </ul>
+
+            </div>
+
+            <!-- CTA -->
+            <div class="faq-cta">
+
+                <h3>
+                    ¿Tu Hikvision muestra alguno de estos errores?
+                </h3>
+
+                <p>
+                    Podemos ayudarte a identificar el problema y orientarte según el modelo y firmware de tu equipo.
+                </p>
+
+                <a
+                    href="https://wa.me/51914239762?text=Hola%20AccesoHik,%20mi%20equipo%20Hikvision%20muestra%20un%20error"
+                    class="btn-whatsapp"
+                    target="_blank"
+                >
+                    💬 Solicitar ayuda por WhatsApp
+                </a>
+
+            </div>
+
+            <!-- VOLVER -->
+            <div class="legal-date">
+
+                <p>
+                    <a href="../">
+                        ← Volver al blog
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+<!-- Footer -->
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- Marca -->
+            <div class="footer-brand">
+
+                <h3>🔓 AccesoHik LATAM</h3>
+
+                <p>
+                    Asistencia remota especializada en recuperación de acceso,
+                    desbloqueo y desvinculación de equipos Hikvision.
+                    Atención rápida, segura y guiada paso a paso.
+                </p>
+
+            </div>
+
+            <!-- Servicios -->
+            <div class="footer-links">
+
+                <h4>Servicios</h4>
+
+                <ul>
+
+                    <li>
+                        <a href="/#reset-password">
+                            Reset de Contraseña
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/#desvincular-hikconnect">
+                            Desvinculación Hik-Connect
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/#combo-hikvision">
+                            Combo Completo Hikvision
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Información -->
+            <div class="footer-links">
+
+                <h4>Información</h4>
+
+                <ul>
+
+                    <li>
+                        <a href="/faq.html">
+                            Preguntas Frecuentes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/blog/">
+                            Guías y Tutoriales
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/legal.html">
+                            Términos y Condiciones
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contacto -->
+            <div class="footer-contact">
+
+                <h4>Contacto</h4>
+
+                <p>
+                    📱 WhatsApp:
+                    
+                    <a 
+                       href="https://wa.me/51914239762"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                    >
+                        +51 914 239 762
+                    </a>
+                </p>
+
+                <p>
+                    🌎 Atención remota para Latinoamérica
+                </p>
+
+                <p>
+                    ⏰ Lunes a Sábado · 9:00 AM – 9:00 PM (GMT-5)
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 AccesoHik LATAM — Servicio técnico independiente especializado en equipos Hikvision.
+            </p>
+
+            <p class="footer-disclaimer">
+                No somos representantes oficiales de Hikvision ni Hik-Connect.
+            </p>
+
+            <p class="footer-countries">
+                🇵🇪 Perú · 🇲🇽 México · 🇨🇴 Colombia · 🇨🇱 Chile · 🇦🇷 Argentina · 🇪🇨 Ecuador · 🇧🇴 Bolivia · 🇻🇪 Venezuela · 🌎 LATAM+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+    // Menú móvil
+    const navToggle = document.querySelector('.nav-toggle');
+
+    if (navToggle) {
+
+        navToggle.addEventListener('click', function() {
+
+            document.querySelector('.nav-menu').classList.toggle('active');
+
+        });
+
+    }
+
+</script>
+
+</body>
+</html>
